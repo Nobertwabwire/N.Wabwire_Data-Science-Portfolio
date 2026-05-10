@@ -1,18 +1,7 @@
-# N.Wabwire_Data-Science-Portfolio
-A portfolio of data science projects in agriculture, economics, and Business analytics.
-# Data Science Portfolio
-
-Welcome to my portfolio! I'm a data-driven Agricultural Economist and Data Scientist passionate about solving problems in agriculture, markets, and public policy through data.
-
-## Projects
-
-### 1. Crop Yield Prediction
-Predicting maize yields using weather and soil data in Western Kenya using Python and scikit-learn.
-
-### 2. Market Price Analysis
-Analyzed fluctuations in Maize prices across Kenya using Excel.
-
-### 3. EDA of Business Trends
-Created a dashboard for agri-SMEs to monitor customer patterns using Excel and Power BI.
-
-Stay tuned — more projects coming!
+# Nobert Wabwire
+## Agricultural Economist | Data Scientist | E-commerce Analytics Enthusiast
+Hi, I'm Nobert Juma Wabwire, an Agricultural Economist and Data Scientist specializing in the intersection of data analytics, agribusiness intelligence, and strategic decision-making. My work focuses on transforming complex unstructured data into actionable insights that improve operational efficiency, market understanding, and sustainable business growth.
+With a data science certificate from the ALX Africa Data Science Program, I have developed strong capabilities in Python, SQL, Power BI, machine learning, predictive modeling, and advanced Excel analytics. My projects have included forecasting food price volatility across East African markets using ARIMA models and machine learning techniques, demonstrating the practical application of data science in solving real-world economic and food security challenges.
+My professional experience spans agribusiness operations, agricultural finance, and public-sector agricultural systems through roles at Bayer East Africa Ltd, Busia County Government, and the Agricultural Finance Corporation. Across these roles, I have supported data collection, reporting, operational analysis, and market-driven decision-making processes that strengthened planning, resource allocation, and stakeholder engagement.
+Beyond technical analysis, I bring expertise in market research, strategic reporting, business analysis, and research writing, including impact assessments, grant proposals, and business development documentation. I am particularly interested in leveraging data-driven solutions to strengthen agricultural value chains, improve financial and operational systems, and support inclusive economic growth across Africa.
+I am building a career and personal brand centered on delivering technology-enabled analytical solutions that bridge the gap between business strategy, data science, and sustainable development.
